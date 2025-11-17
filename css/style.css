@@ -1,0 +1,92 @@
+/* All Common CSS Start  */
+*{
+    margin:0px;
+    padding:0px;
+    outline:0px;
+    box-sizing:border-box;
+}
+     
+a{
+    text-decoration:none;
+}
+ul,
+ol{
+    list-style:none;
+}
+.container{
+    width:1320px;
+    margin:0 auto;
+}
+/* All Common CSS End  */
+/* HeaderPart Start  */
+#headerPart{
+    
+    background:hsl(180, 13%, 95%);
+}
+   
+.header{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+}
+.menu{
+    display: flex;
+    align-items: center;
+}
+.menu ul{
+    display: flex;
+    
+}
+
+.menu ul li a{
+    padding:0 30PX;
+    font-family: "Google Sans Code", monospace;
+
+    font-weight: 400;
+    font-size: 20px;
+   color: #000;
+    
+}
+.button{
+    margin-left: 60px;
+}
+.button a{
+    padding:18px 35px;
+    background:#FF0000;
+    border-radius:0px;
+    color: #FFFF;
+    display: inline-block;
+   
+}
+
+/* HeaderPart End  */
+
+/* Banner Part Start  */
+#bannerPart{
+    background: rgb(239, 244, 244);
+    padding:26px;
+}
+.bannerFlex{
+    display: flex;
+}
+    
+
+/* Banner Part End  */
+.bannerLeft{
+    
+}
+/* Banner Part Start  */
+/* Banner Part End  */
+
+/* Banner Part Start  */
+/* Banner Part End  */
+
+/* Banner Part Start  */
+/* Banner Part End  */
+
+/* Banner Part Start  */
+/* Banner Part End  */
+
+/* Banner Part Start  */
+/* Banner Part End  */
+
